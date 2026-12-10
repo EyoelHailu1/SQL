@@ -1,0 +1,1 @@
+This project uses SQL Server to explore a sample clinic database that connects patients, doctors, admissions, and diagnoses. The queries show how to join those records, find patients admitted with a specific diagnosis, and count distinct diagnoses.
